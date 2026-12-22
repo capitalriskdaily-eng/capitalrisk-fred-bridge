@@ -10,6 +10,7 @@ permissions:
 
 jobs:
   refresh-fred:
+    timeout-minutes: 8
     runs-on: ubuntu-latest
 
     steps:

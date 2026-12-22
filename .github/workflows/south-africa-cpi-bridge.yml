@@ -13,6 +13,7 @@ concurrency:
 
 jobs:
   update:
+    timeout-minutes: 8
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
